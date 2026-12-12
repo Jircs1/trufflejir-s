@@ -27,7 +27,7 @@
     "@truffle/interface-adapter": "^0.5.37",
     "@truffle/require": "^2.1.43",
     "@truffle/resolver": "^9.0.53",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "inquirer": "8.2.4"
   },
   "devDependencies": {

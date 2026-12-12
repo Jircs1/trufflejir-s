@@ -68,7 +68,7 @@
     "ganache": "7.9.1",
     "get-port": "^5.1.1",
     "get-random-values": "^1.2.2",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "inquirer": "8.2.2",
     "iter-tools": "^7.5.0",
     "js-interpreter": "2.2.0",

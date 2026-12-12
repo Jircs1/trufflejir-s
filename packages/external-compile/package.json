@@ -24,7 +24,7 @@
     "@truffle/contract-schema": "^3.4.16",
     "@truffle/expect": "^0.1.7",
     "debug": "^4.3.1",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "web3-utils": "1.10.0"
   },
   "devDependencies": {
